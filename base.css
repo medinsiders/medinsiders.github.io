@@ -177,7 +177,7 @@ a.lk:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
 .cta-card>*{position:relative}
 .cta-card b{color:#fff;font-family:"Source Serif 4",Georgia,serif;font-weight:500;font-size:32px;letter-spacing:-.01em}
 .cta-card .btn{background:#fff;color:var(--blue);border-color:#fff}
-.cta-card .btn .ico{color:#25d366}
+.cta-card .btn .ico{color:var(--blue)}
 .tsearch{border-radius:8px;font-size:18px;padding:13px 18px;margin-top:32px}
 details.submit{border:2px solid var(--blue)}
 details.submit label{font-size:16px}
@@ -316,3 +316,10 @@ body{line-height:1.5}                                               /* [6] body 
 .dlg [hidden]{display:none!important}
 .s-open,.s-soon{color:var(--blue);background:var(--tint)}
 .s-closed,.s-na{color:var(--muted);background:var(--tile)}
+/* Suggest an opportunity page: the Google Form sits inside the site */
+.suggest{max-width:760px;margin:0 auto;padding-top:28px}
+.suggest .lead{font-size:18px;line-height:1.55;margin:0 0 14px}
+.suggest .steps{margin:0 0 22px;padding-left:22px;line-height:1.6}
+.gform{display:block;width:100%;height:1950px;border:0;border-radius:16px;background:#fff}
+.suggest .note{font-size:14px;margin:12px 0 0;text-align:center}
+@media (max-width:640px){.suggest .lead{font-size:16px}.gform{height:2200px;border-radius:12px}}
